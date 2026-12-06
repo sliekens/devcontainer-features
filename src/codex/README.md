@@ -6,7 +6,7 @@ The feature installs:
 
 - `codex`
 - a bundled `rg` binary that matches the upstream Codex package layout
-- `codex-code-mode-host` when the release bundles it (Codex v0.143.0 and newer); older releases skip it with a notice
+- `codex-code-mode-host` when the selected release bundles it; releases without it skip the helper with a notice
 
 ## Example Usage
 
